@@ -1,0 +1,26 @@
+# Build output
+build/
+output/
+bin/
+obj/
+
+# Visual Studio user state
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Binaries
+*.dll
+*.asi
+*.lib
+*.exp
+*.pdb
+*.obj
+*.ilk
+
+# Logs and local scratch
+*.log
+*.bak
+_review/

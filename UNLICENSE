@@ -1,0 +1,39 @@
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or distribute this
+software, either in source code form or as a compiled binary, for any purpose,
+commercial or non-commercial, and by any means.
+
+In jurisdictions that recognize copyright laws, the author or authors of this
+software dedicate any and all copyright interest in the software to the public
+domain. We make this dedication for the benefit of the public at large and to
+the detriment of our heirs and successors. We intend this dedication to be an
+overt act of relinquishment in perpetuity of all present and future rights to
+this software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <https://unlicense.org>
+
+--------------------------------------------------------------------------------
+SCOPE
+
+The dedication above covers the original code in this repository: script.cpp,
+script.h, the build files, the INI and the documentation.
+
+It does NOT and cannot cover third-party material. The original code above is
+dedicated; nothing else is.
+
+The ScriptHookRDR2 SDK is a build dependency you download from its author
+(Alexander Blade, <https://www.dev-c.com/rdr2/scripthookrdr2/>) — it is not
+included in this repository. The single non-original file here, sdk/natives.h,
+is a mechanically regenerated declaration header from the community native
+database at <https://alloc8or.re/rdr3/nativedb/>. See THIRD-PARTY.md.
+
+This project is not affiliated with, endorsed by, or sponsored by Rockstar
+Games or Take-Two Interactive.
